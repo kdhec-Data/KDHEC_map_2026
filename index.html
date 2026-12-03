@@ -77,4 +77,4 @@ $('tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{activeTab=b.datas
 
 $('energyFile').addEventListener('change',async e=>{try{const f=e.target.files[0];if(f)applyRegionalData(JSON.parse(await f.text()));}catch(err){alert('데이터 불러오기 실패: '+err.message);}});
 fetch('./energy-regions.json').then(r=>{if(!r.ok)throw Error('데이터 미등록');return r.json();}).then(applyRegionalData).catch(()=>refreshEnergyNotice());
-</script></body></html>
+</script><script src="./heat-pipes-single.js"></script></body></html>
